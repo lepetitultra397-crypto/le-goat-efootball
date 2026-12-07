@@ -1,0 +1,9 @@
+{
+  "name": "Le Goat D'efootball",
+  "short_name": "Le Goat",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#090909",
+  "theme_color": "#080808",
+  "description": "Boutique Le Goat D'efootball"
+}

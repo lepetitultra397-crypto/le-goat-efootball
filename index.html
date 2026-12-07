@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="Le Goat D'efootball — boutique de pièces et comptes eFootball.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <title>Le Goat D'efootball</title>
+  <style>
+    :root{--gold:#f4c51b;--black:#080808;--panel:#171717;--muted:#c7c7c7}
+    *{box-sizing:border-box} body{margin:0;background:#090909;color:#fff;font:16px system-ui,Arial,sans-serif}
+    header{padding:24px 18px 20px;text-align:center;background:radial-gradient(ellipse at top,#594000,#090909 68%);border-bottom:2px solid var(--gold)}
+    .goat{font-size:48px} h1{margin:5px 0;color:var(--gold);font-size:clamp(27px,7vw,42px);line-height:1.05}
+    header p{margin:8px 0 0;color:#eee;font-weight:600}
+    nav{display:flex;gap:8px;overflow:auto;padding:12px;background:#111;position:sticky;top:0;z-index:2}
+    nav a{flex:1;min-width:max-content;text-align:center;text-decoration:none;color:#fff;border:1px solid #8c6b00;border-radius:12px;padding:10px 12px;font-weight:700}
+    main{max-width:900px;margin:auto;padding:16px}
+    section{margin:18px 0;padding:17px;background:var(--panel);border:1px solid #5f4a08;border-radius:16px}
+    h2{color:var(--gold);margin:0 0 13px;font-size:22px}
+    .intro{line-height:1.5;color:#eee}
+    .product{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid #393939}
+    .product:last-child{border:0}.price{color:var(--gold);font-weight:800;white-space:nowrap}
+    button,.cta{border:0;border-radius:12px;padding:11px 14px;background:var(--gold);color:#111;font-weight:900;text-decoration:none;cursor:pointer}
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:10px}
+    .card{padding:14px;border:1px solid #5b490d;border-radius:13px;background:#101010}
+    .card strong{display:block;color:var(--gold);margin:5px 0}
+    .card p{font-size:14px;color:#ddd;min-height:42px}
+    .payment{display:flex;flex-wrap:wrap;gap:8px}.payment span{padding:8px 11px;border-radius:9px;background:#292929;border:1px solid #555}
+    .whatsapp{display:block;text-align:center;background:#19c765;color:#041b0d;font-size:18px;margin-top:12px}
+    .small{font-size:12px;color:#aaa;line-height:1.5}
+    footer{text-align:center;padding:22px;color:#bbb;border-top:1px solid #554400}
+    @media(max-width:420px){.product{align-items:flex-start;flex-direction:column}.product button{width:100%}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="goat">🐐👑</div>
+  <h1>LE GOAT D'EFOOTBALL</h1>
+  <p>Joue comme un roi !</p>
+</header>
+<nav>
+  <a href="#pieces">🪙 Pièces</a><a href="#comptes">🎮 Comptes</a><a href="#paiement">💳 Paiement</a><a href="#contact">☎ Contact</a>
+</nav>
+<main>
+  <section>
+    <h2>Bienvenue, champion !</h2>
+    <p class="intro">Retrouve ici les offres de la boutique Le Goat D'efootball. Choisis un pack de pièces ou demande des informations sur les comptes disponibles.</p>
+  </section>
+  <section id="pieces">
+    <h2>🪙 Prix des pièces eFootball</h2>
+    <div id="piece-list"></div>
+  </section>
+  <section id="comptes">
+    <h2>👑 Comptes eFootball</h2>
+    <div class="cards">
+      <article class="card">⭐<strong>Compte Légendes</strong><p>Comptes avec joueurs légendaires.</p><button onclick="ask('Je souhaite des informations sur un compte avec joueurs légendaires.')">Demander le prix</button></article>
+      <article class="card">🪙<strong>Compte Gros Coins</strong><p>Comptes avec beaucoup de pièces.</p><button onclick="ask('Je souhaite des informations sur un compte avec beaucoup de pièces.')">Demander le prix</button></article>
+      <article class="card">⚽<strong>Compte Équipe Forte</strong><p>Comptes avec une équipe bien construite.</p><button onclick="ask('Je souhaite des informations sur un compte avec une équipe forte.')">Demander le prix</button></article>
+      <article class="card">👑<strong>Compte Premium</strong><p>Comptes premium et joueurs de haut niveau.</p><button onclick="ask('Je souhaite des informations sur un compte premium.')">Demander le prix</button></article>
+    </div>
+    <p class="small">Disponibilités et prix à confirmer auprès du vendeur. Vérifie les règles officielles du jeu avant tout transfert de compte.</p>
+  </section>
+  <section id="paiement">
+    <h2>💳 Moyens de paiement</h2>
+    <div class="payment"><span>Orange Money</span><span>MTN Money</span><span>Wave</span><span>Autres moyens à confirmer</span></div>
+    <p class="small">Les paiements ne sont pas encore connectés dans cette version. Confirme toujours le montant et le bénéficiaire avant de payer.</p>
+  </section>
+  <section id="contact">
+    <h2>☎ Contact et commandes</h2>
+    <p>WhatsApp : <strong>05 00 31 48 73</strong></p>
+    <a class="cta whatsapp" href="https://wa.me/2250500314873?text=Bonjour%20Le%20Goat%20D%27efootball%2C%20je%20souhaite%20passer%20une%20commande." target="_blank" rel="noopener">🟢 COMMANDER SUR WHATSAPP</a>
+  </section>
+</main>
+<footer>🐐 LE GOAT D'EFOOTBALL — Merci pour votre confiance !</footer>
+<script>
+const packs = [
+ ["750 pièces","2 500 FCFA"],["1 500 pièces","5 000 FCFA"],
+ ["3 000 pièces","10 000 FCFA"],["5 000 pièces","20 000 FCFA"],
+ ["7 500 pièces","35 000 FCFA"],["10 000 pièces","55 000 FCFA"],
+ ["12 000 pièces","70 000 FCFA"]
+];
+const list=document.getElementById('piece-list');
+packs.forEach(([name,price])=>{
+ const row=document.createElement('div');row.className='product';
+ const label=document.createElement('div');label.innerHTML='<strong>'+name+'</strong><div class="price">'+price+'</div>';
+ const btn=document.createElement('button');btn.textContent='Commander';btn.onclick=()=>ask('Je souhaite commander '+name+' au prix de '+price+'.');
+ row.append(label,btn);list.append(row);
+});
+function ask(message){const url='https://wa.me/2250500314873?text='+encodeURIComponent('Bonjour Le Goat D’efootball, '+message);window.open(url,'_blank','noopener');}
+if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));}
+</script>
+</body></html>
